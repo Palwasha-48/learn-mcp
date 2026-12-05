@@ -1,0 +1,11 @@
+{
+  "name": "learn-mcp-step-02",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-04",
+  "kv_namespaces": [
+    {
+      "binding": "NOTES",
+      "id": "0d288fb976504e6bb91979aae5510d4c"
+    }
+  ]
+}

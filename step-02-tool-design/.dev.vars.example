@@ -1,0 +1,2 @@
+# Step 01 has no secrets. This file is a placeholder to show the expected pattern.
+# If a later step needs secrets, copy this file to .dev.vars and fill in real values locally.
