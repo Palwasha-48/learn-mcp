@@ -22,7 +22,7 @@ export function readAuthSecret(env: Env): string {
     throw new Error(
       "BETTER_AUTH_SECRET is missing or shorter than 32 characters. " +
         "Locally, copy .dev.vars.example to .dev.vars and set it. " +
-        "When deployed, run: wrangler secret put BETTER_AUTH_SECRET",
+        "When deployed, run: npx cf workers secrets update BETTER_AUTH_SECRET",
     );
   }
 

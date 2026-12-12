@@ -24,7 +24,7 @@ const CIMD_REDIRECT_URI = "https://client.example/callback";
 
 beforeEach(async () => {
   // Every test starts from an empty database with the Better Auth schema, so a
-  // local `wrangler dev` database is never a hidden dependency.
+  // local `cf dev` database is never a hidden dependency.
   await applyD1Migrations(env.AUTH_DB, inject("d1Migrations"));
   await clearAuthTables();
 });

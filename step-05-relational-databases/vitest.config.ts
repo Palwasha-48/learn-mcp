@@ -4,7 +4,8 @@ import { defineConfig } from "vitest/config";
 export default defineConfig({
   plugins: [
     cloudflareTest({
-      wrangler: { configPath: "./wrangler.jsonc" },
+      // Read the Worker's bindings from cloudflare.config.ts.
+      config: true,
       miniflare: {
         // A fresh clone has no .dev.vars, so tests supply their own fake signing
         // secret. It only ever exists inside a test run.
