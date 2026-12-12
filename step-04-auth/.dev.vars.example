@@ -1,0 +1,9 @@
+# Copy this file to .dev.vars for local development (wrangler dev and npm test).
+# .dev.vars is git-ignored, so it never reaches your fork.
+#
+# Generate a value with:
+#   npx auth secret
+# and paste the part after "BETTER_AUTH_SECRET=" below. Any random string of at
+# least 32 characters works. When you deploy, set it as a Worker secret instead:
+#   npx wrangler secret put BETTER_AUTH_SECRET
+BETTER_AUTH_SECRET=replace-with-a-random-string-of-at-least-32-characters

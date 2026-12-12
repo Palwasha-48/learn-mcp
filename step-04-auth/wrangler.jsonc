@@ -1,0 +1,22 @@
+{
+	// Worker name for Step 04. Deploys beside the earlier steps.
+	"name": "learn-mcp-step-04",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-12-08",
+	"kv_namespaces": [
+		{
+			"binding": "NOTES",
+			// Step 04 notes KV namespace (learn-mcp-step-04-notes).
+			"id": "b8172c801c3842eaaaf2801337f50230"
+		}
+	],
+	"d1_databases": [
+		{
+			// Better Auth's sign-in database for Step 04 (learn-mcp-step-04-auth).
+			// Holds users, sessions, accounts, organizations and members only.
+			"binding": "AUTH_DB",
+			"database_name": "learn-mcp-step-04-auth",
+			"database_id": "2c91f7bb-ed1f-41f3-a2bf-d99659a412d7"
+		}
+	]
+}
