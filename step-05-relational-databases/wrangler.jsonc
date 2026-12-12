@@ -1,0 +1,25 @@
+{
+	// Worker name for Step 05. Deploys beside the earlier steps.
+	"name": "learn-mcp-step-05",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-12-13",
+	"kv_namespaces": [
+		{
+			"binding": "NOTES",
+			// Placeholder: step 05 must not share step 04's notes namespace. The README
+			// replaces the KV notes tools (and this binding) with Neon sales data later
+			// in this step, so no step 05 namespace is created.
+			"id": "REPLACE_BEFORE_DEPLOY_step05_notes_placeholder"
+		}
+	],
+	"d1_databases": [
+		{
+			// Better Auth's sign-in database for Step 05 (learn-mcp-step-05-auth).
+			// Holds users, sessions, accounts, organizations and members only.
+			// Placeholder ID until the database is created; never step 04's database.
+			"binding": "AUTH_DB",
+			"database_name": "learn-mcp-step-05-auth",
+			"database_id": "REPLACE_WITH_learn-mcp-step-05-auth_ID"
+		}
+	]
+}
