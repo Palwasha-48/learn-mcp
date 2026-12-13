@@ -133,7 +133,7 @@ export function signInPage({ oauthQuery, clientLabel }: SignInPageInput): Respon
 
   const content = `
 <h1>Sign in to Stockroom</h1>
-<p><span class="client">${escapeHtml(clientLabel)}</span> wants to connect to Stockroom's notes server.</p>
+<p><span class="client">${escapeHtml(clientLabel)}</span> wants to connect to Stockroom's sales data server.</p>
 <p class="hint">Only continue if you started this from your AI app (Claude or ChatGPT). A client's name is a claim it makes about itself, not something we verified.</p>
 
 <form method="post" action="/api/auth/sign-in/email">
@@ -180,7 +180,7 @@ export function consentPage({ oauthQuery, clientLabel, email, scopes }: ConsentP
 
   const content = `
 <h1>Allow access?</h1>
-<p><span class="client">${escapeHtml(clientLabel)}</span> is asking to use your Stockroom notes as <strong>${escapeHtml(email)}</strong>.</p>
+<p><span class="client">${escapeHtml(clientLabel)}</span> is asking to read your company's Stockroom sales data as <strong>${escapeHtml(email)}</strong>.</p>
 <p>It will be able to:</p>
 <ul>${scopeItems || "<li>Use the tools this server exposes.</li>"}</ul>
 <p class="hint">You can remove its access later by reconnecting the server in your AI app. The client's name is a claim it makes about itself.</p>

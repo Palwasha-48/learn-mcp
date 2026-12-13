@@ -3,8 +3,8 @@ import { bindings, defineConfig } from "cf/config";
 /**
  * Step 05's Worker, deployed beside the earlier steps as learn-mcp-step-05.
  *
- * Both resource IDs are placeholders until step 05's own resources exist, so
- * this step can never touch step 04's sign-in database or notes store.
+ * Every resource here is step 05's own, never step 04's, so a change here can
+ * never break an earlier step while it is graded.
  */
 export default defineConfig({
 	worker: {
@@ -16,17 +16,17 @@ export default defineConfig({
 			// sessions, accounts, companies and members only.
 			AUTH_DB: bindings.d1({
 				name: "learn-mcp-step-05-auth",
-				id: "REPLACE_WITH_learn-mcp-step-05-auth_ID",
-			}),
-			// Kept only so the copied notes tools still build. The README replaces
-			// them, and this binding, with Neon sales data later in this step.
-			NOTES: bindings.kv({
-				id: "REPLACE_BEFORE_DEPLOY_step05_notes_placeholder",
+				id: "4b856bf5-9f3d-43b6-8c0a-5aca607e9298",
 			}),
 			// Better Auth's signing secret. Locally it comes from .dev.vars; when
 			// deployed, you set it in your own terminal with
 			// `npx cf workers secrets update BETTER_AUTH_SECRET`.
 			BETTER_AUTH_SECRET: bindings.secret(),
+			// Neon Postgres, the business database. Locally it comes from
+			// .dev.vars (the dev branch's pooled string); when deployed, you set
+			// it in your own terminal with
+			// `npx cf workers secrets update DATABASE_URL` (the step-05 branch).
+			DATABASE_URL: bindings.secret(),
 		},
 	},
 });

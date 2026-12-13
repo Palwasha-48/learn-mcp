@@ -7,3 +7,12 @@
 # least 32 characters works. When you deploy, set it as a Worker secret instead:
 #   npx cf workers secrets update BETTER_AUTH_SECRET
 BETTER_AUTH_SECRET=replace-with-a-random-string-of-at-least-32-characters
+
+# Neon Postgres, the business database, for npm run dev. Use your dev branch's
+# *pooled* connection string (its host has "-pooler" in it). When you deploy,
+# set the step-05 branch's string as a Worker secret instead, in your own
+# terminal:
+#   npx cf workers secrets update DATABASE_URL
+# npm test never uses this value: it points the Worker at its own throwaway
+# test database (see .env.example).
+DATABASE_URL=
