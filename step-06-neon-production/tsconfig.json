@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "lib": ["ES2023"],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "types": ["node", "@cloudflare/vitest-plugin/types"],
+    "isolatedModules": true,
+    "strict": true,
+    "noEmit": true,
+    // The migration scripts run directly in Node, which needs the .ts
+    // extension on their imports.
+    "allowImportingTsExtensions": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "verbatimModuleSyntax": true
+  },
+  "include": [
+    "src/**/*.ts",
+    "test/**/*.ts",
+    "scripts/**/*.ts",
+    "cloudflare.config.ts",
+    "vite.config.ts",
+    "vitest.config.ts",
+    ".cloudflare/types"
+  ]
+}

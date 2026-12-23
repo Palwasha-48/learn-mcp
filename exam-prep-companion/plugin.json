@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pcao-f-exam-prep-companion",
+  "version": "0.1.0",
+  "description": "A practical study companion for organizing PCAO-F exam preparation, practice, weak areas, registration, and exam-day readiness.",
+  "author": { "name": "OpenAI" },
+  "keywords": ["exam preparation", "study planning", "PCAO-F", "practice"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PCAO-F Exam Prep Companion",
+        "shortDescription": "Plan and track exam prep",
+        "longDescription": "Organize PCAO-F exam preparation with a realistic study plan, scenario practice, weak-area review, registration reminders, and an exam-day checklist. Uses the exam information the learner provides and flags conflicting details for confirmation.",
+        "developerName": "OpenAI",
+        "category": "Education",
+        "capabilities": [],
+        "defaultPrompt": "Help me organize my PCAO-F exam preparation. Start by asking what I have studied and how much time I have."
+      }
+    }
+  }
+}
